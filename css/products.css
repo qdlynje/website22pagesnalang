@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    background-color: #f0faf5;
+}
+
+.health-tips {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 20px;
+    background-image: url('../images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.health-tips::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.tip-link {
+    text-decoration: none;
+    color: black;
+}
+
+.tip-card {
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 5px 5px 0px #1f5f61;
+    border: 2.5px solid #1f5f61;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.tip-link:nth-child(1) .tip-card { border-top: 6px solid #4CAF50; }
+.tip-link:nth-child(2) .tip-card { border-top: 6px solid #2196F3; }
+.tip-link:nth-child(3) .tip-card { border-top: 6px solid #FF9800; }
+.tip-link:nth-child(4) .tip-card { border-top: 6px solid #9C27B0; }
+.tip-link:nth-child(5) .tip-card { border-top: 6px solid #F44336; }
+.tip-link:nth-child(6) .tip-card { border-top: 6px solid #00BCD4; }
+
+.tip-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+}
+
+.tip-card h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #1f5f61;
+    margin: 15px 16px 8px 16px;
+}
+
+.tip-card p {
+    font-size: 0.92rem;
+    color: #444;
+    margin: 0 16px 16px 16px;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.tip-card:hover {
+    transform: translate(-3px, -5px);
+    box-shadow: 8px 8px 0px #1f5f61;
+}
+
+@media (max-width: 1024px) {
+    .tips-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+
+    .health-tips {
+        padding: 30px 12px;
+    }
+
+    .tip-card h3 {
+        font-size: 1.1rem;
+    }
+}

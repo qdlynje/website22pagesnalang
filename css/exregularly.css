@@ -1,0 +1,39 @@
+body{
+    padding: 30px;
+    background-color: rgba(44, 42, 42, 0.897);
+    text-align: center;
+}
+
+.links {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.links a {
+    display: inline-block;
+    margin: 5px 10px;
+    padding: 10px 20px;
+    text-decoration: none;
+    background: #0e0f0f;
+    color: white;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+    box-shadow: #535353;
+}
+
+.links a:hover {
+    transform: translateY(-3px);
+}
+
+.imgxer img{ 
+    border-radius: 30px;
+}
+
+header h2{
+       color: white;
+}
+.text{
+    color: rgb(211, 207, 207);
+    font-size: 1.2rem;
+}

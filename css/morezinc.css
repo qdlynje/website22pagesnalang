@@ -1,0 +1,123 @@
+body{
+     background-color: rgb(142, 255, 142);
+      padding: 30px;
+      gap: 30px;
+    margin: 0;
+    font-family: Arial;
+  }
+
+
+header h2{
+     letter-spacing: 10px;
+     color: rgb(5, 29, 1);
+     background-color: rgb(108, 201, 108);
+     padding: 55px;
+     text-align: center;
+
+}
+
+.zinczinc{
+      background-color: rgb(138, 248, 138);
+
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.mgapic{
+    display: flex;
+    padding: 20px;
+    gap: 10px;
+}
+
+
+
+.picto div {
+  flex: 1 1 200px; 
+  max-width: 250px;
+}
+
+
+.pic1 img{
+    width: 900px;
+    border-radius: 10px;
+    box-shadow: rgb(255, 149, 205);
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+.pic2 img{
+    width: 200px;
+    border-radius: 10px;
+     box-shadow: rgb(124, 251, 255);
+}
+
+.pic3 img{
+    width: 200px;
+    border-radius: 10px;
+     box-shadow: rgb(255, 149, 205);
+}
+
+.pic4 img{
+    width: 200px;
+    border-radius: 10px;
+     box-shadow: rgb(124, 251, 255);
+}
+
+.pic5 img{
+    width: 200px;
+    border-radius: 10px;
+     box-shadow: rgb(255, 149, 205);
+}
+
+
+.bold{
+   font-weight: bold;
+   color: rgb(0, 58, 8);
+}
+
+.zinczinc{
+    color: rgb(21, 151, 38);
+    font-size: 1.2rem;
+}
+
+.wow p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.name{
+    font-weight: bold;
+}
+
+.refe{
+      background-color: rgb(157, 255, 165);
+      padding: 20px;
+}
+
+.Reference a{
+     color: rgb(0, 92, 5);
+     font-style: italic;
+}
+
+.links a {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 12px 22px;
+    text-decoration: none;
+    background-color: #00310f;
+    color: white;
+    border-radius: 8px;
+
+}
+
+
+.links a :hover {
+    text-align: center;
+}
+
+.but{
+    text-align: center;
+}

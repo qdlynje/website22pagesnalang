@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(255, 218, 163);
+    color: rgb(73, 53, 27);
+    padding: 55px;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header h2{
+    background-color: rgb(240, 195, 141);
+   color: rgb(116, 97, 57);
+   letter-spacing: 10px;
+   text-align: center;
+   padding: 30px;
+}
+.ascoo1 img{
+    padding: 30px;
+    width: 800px;
+    gap: 30px;
+}
+
+.spancoo{
+    font-weight: bold;
+}
+
+
+
+.ascoo{  
+      color: rgb(255, 255, 255);
+      background-color: rgb(250, 198, 139);
+      display: flex;
+
+}
+
+.ascoo1{
+    display: flex;
+    text-align: left;
+    color: rgb(73, 53, 27);
+   
+}
+
+
+.links a {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 12px 22px;
+    text-decoration: none;
+    background-color: #c56e34;
+    color: white;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+    justify-content: center;
+
+}
+
+
+.links a :hover {
+    transform: translateY(-2px);
+    text-align: center;
+}

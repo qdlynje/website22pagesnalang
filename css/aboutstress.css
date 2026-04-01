@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f7f7;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+header h2{
+     background-color: #5b606e;
+      color: #c3c4c5;
+      text-align: left;
+      padding: 55px;
+}
+
+.stress{
+    gap: 40px;
+    padding: 35px;
+    display: flex;
+}
+
+.katress{
+color: #2c3e50;
+}
+
+.ssss{
+    color: #2c3e50;
+}
+.what{
+      font-weight: bold;
+
+}
+
+.how{
+    font-weight: bold;
+}
+
+.cause{
+    font-weight: bold;
+}
+
+.mgapic{
+ display: flex;
+ padding: 55px;
+}
+
+.pic{
+    gap: 30px;
+    padding: 55px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.pic1 img{
+    width: 500px;
+    border-radius: 10px;
+}
+
+.pic2 img{
+    width: 700px;
+    border-radius: 10px;
+}
+
+.pic3 img{
+    width: 500px;
+    border-radius: 10px;
+}
+
+.kuha{
+    text-align: center;
+    padding: 40px;
+    
+
+    
+}
+
+header h3{
+     background-color: #1e3246;
+      color: #c3c4c5;
+       padding: 10px;
+
+}
+
+.work{
+    color: #c3c4c5;
+    font-weight: bold; 
+    background-color: #1e3246;
+    letter-spacing: 5px;
+}
+
+.copytext{
+    text-align: justify;
+
+}
+
+.copy{
+    display: flex;
+    gap: 100px;
+}
+
+.cite{
+    background-color: #9ea9b3;
+   padding: 100px;
+   height: 1px;
+   text-align: top;
+  
+}
+
+.web{
+    color: #3a6591;
+}
+
+.clock img{
+    width:800px;
+    box-shadow: #3a6591;
+}
+
+.center a{
+    justify-content: center;
+    align-items: center;
+}
+
+.links a {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 12px 22px;
+    text-decoration: none;
+    background-color: #1e3246;
+    color: white;
+    border-radius: 8px;
+
+}
+
+
+.links a :hover {
+    transform: translateY(-2px);
+    text-align: center;
+}
+
+header h5{
+       background-color: #5b606e;
+       text-align: center;
+       color: #6e7480;
+       padding: 10px;
+}

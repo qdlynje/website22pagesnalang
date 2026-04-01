@@ -1,0 +1,73 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #e8eaf6;
+    color: #1a237e;
+    line-height: 1.6;
+    text-align: center;}
+
+.links {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.links a {
+    display: inline-block;
+    margin: 5px 10px;
+    padding: 10px 20px;
+    text-decoration: none;
+    background: linear-gradient(135deg, #6EC1E4, #2A9DF4);
+    color: white;
+    font-weight: 600;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+}
+
+.links a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    background: linear-gradient(135deg, #2A9DF4, #6EC1E4);
+}
+
+header h1 {
+    margin: 20px 0 25px 0;
+    font-size: 2.5rem;
+    color: #303f9f;
+}
+
+.sleep-content {
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+.sleep-content img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    margin-bottom: 25px;
+}
+
+.about-sleep h2 {
+    font-size: 1.8rem;
+    color: #303f9f;
+    margin-bottom: 15px;
+}
+
+.about-sleep p {
+    font-size: 1.1rem;
+    color: #3f51b5;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+@media (max-width: 600px) {
+    .sleep-content img {
+        max-width: 100%;
+    }
+}

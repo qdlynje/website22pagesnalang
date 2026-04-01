@@ -1,0 +1,84 @@
+body{
+    gap: 10px;
+    background-color: rgb(255, 253, 142);
+    color: rgb(39, 39, 39);
+    padding: 55px;
+    font-size: 14px;
+}
+
+header h2{
+  background-color: rgb(241, 239, 110);
+  text-align: center;
+   color: rgb(39, 39, 39);
+   padding: 55px;
+   text-transform: uppercase;
+   
+}
+
+.multi{ 
+    background-color: rgb(249, 255, 172);
+}
+
+.multi1{
+    display: flex;
+    gap: 55px;
+}
+
+.bene{
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+
+.totoo2{
+   background-color: rgb(247, 255, 135);
+   gap: 30px;
+}
+
+.benben{
+    font-weight: bold;
+}
+
+.lala{
+    background-color: rgb(249, 255, 172);
+    text-align: center;
+    color:  rgb(249, 255, 172);
+      word-break: break-word;
+}
+
+.links a {
+     display: inline-block;
+  padding: 10px 15px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+
+}
+
+
+.links a :hover {
+    transform: translateY(-2px);
+    text-align: center;
+}
+
+.refe{
+      background-color: rgb(249, 255, 172);
+      padding: 20px;
+}
+
+.Reference a{
+     color: rgb(39, 39, 39);
+}
+
+ .text {
+    padding: 10px;
+  }
+
+  @media (max-width: 768px) {
+  .multi1 {
+    flex-direction: column;
+    align-items: center;
+  }
+  }

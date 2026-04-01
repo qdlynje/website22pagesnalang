@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 50px;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff3e0;
+    color: #5D4037;
+    line-height: 1.6;
+    text-align: center;
+}
+
+header h2{
+    color: #ece2c7;
+    background-color: #a86f4e;
+    text-shadow: #fff3e0;
+    white-space: 10px;
+    letter-spacing:5px;
+}
+
+
+.triangle img{
+    padding: 0;
+    width: 60%;
+    box-shadow: #5D4037;
+}
+
+.ulit{
+    display: flex;
+
+
+
+}
+
+.nutri{
+ padding: 10px;
+ text-align: left;
+
+}
+.nutriss{
+     font-size: 1rem;
+     display: block
+     ;
+}
+
+.nutris h2{
+    color: #EF6C00;
+}
+
+.esheading{
+    color: #EF6C00;
+}
+
+.nutri1{
+    text-align: left;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.nutri1 h2{
+     color: #EF6C00;
+}
+
+.taste{
+     color: #EF6C00;
+}
+
+.tufts{
+    background-color: #887975;
+}
+
+.imgnut img{
+    width: 600px;
+    border-radius: 50px;
+}
+
+.vegveg{
+    border-radius: 50px;
+    box-shadow: #81706a;
+    gap: 0;
+    justify-content: space-between;
+    display: flex;
+}
+
+.vegveg img{
+    padding: 30px;
+    width: 700px;
+    border-radius: 50px;
+}
+
+.vegveg h2{
+     color: #EF6C00;
+     text-decoration: double;
+     text-transform: uppercase;
+     text-shadow: #5D4037;
+     text-orientation: upright;
+     writing-mode: vertical-rl;
+     font-size: medium;
+}
+
+.how{
+     color: #EF6C00;
+     font-weight: bold;
+}
+
+.vegee{
+     align-items: center;
+    text-align: left;
+    justify-content: space-between;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 40px;
+}
+
+.links a {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 12px 22px;
+    text-decoration: none;
+    background-color: #eb7a39;
+    color: white;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+.links a :hover {
+    transform: translateY(-2px);
+    text-align: right;
+}
